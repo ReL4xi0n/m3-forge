@@ -12,6 +12,8 @@ project has a `src/` folder, else `assets/m3/` (`install-assets` picks it; `--de
   its usual folder and import the skill CSS once from the entry module (`frameworks.md`). Add no UI
   library, CSS-in-JS or utility CSS framework.
 - A project with a role-based M3 theme (`themeFiles`): keep it and add only what is missing.
+- Every page starts from its screen type's skeleton in `layouts.md` (shell, title, spacing and
+  shape ladders); add it to the screen plan before writing code.
 
 ## Steps
 
