@@ -1,0 +1,2095 @@
+{
+  "id": "dev-web-r11",
+  "sessions": 3,
+  "failed": [],
+  "rows": [
+    {
+      "runId": "r6-skill-r1",
+      "condition": "r6-skill",
+      "repeat": 1,
+      "cell": "clinic-schedule.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          3,
+          3,
+          3
+        ],
+        "hierarchy-typography": [
+          3,
+          3,
+          2
+        ],
+        "color-roles": [
+          3,
+          3,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          3,
+          2
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          3,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 3,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r6-skill-r2",
+      "condition": "r6-skill",
+      "repeat": 2,
+      "cell": "clinic-schedule.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          3
+        ],
+        "hierarchy-typography": [
+          3,
+          3,
+          2
+        ],
+        "color-roles": [
+          3,
+          2,
+          2
+        ],
+        "shape-expressive": [
+          3,
+          2,
+          3
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 3,
+        "hierarchy-typography": 3,
+        "color-roles": 2,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r6-skill-r3",
+      "condition": "r6-skill",
+      "repeat": 3,
+      "cell": "clinic-schedule.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          3
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          3
+        ],
+        "color-roles": [
+          3,
+          2,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          2,
+          3
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          2,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 3,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r6-skill-r1",
+      "condition": "r6-skill",
+      "repeat": 1,
+      "cell": "expense-report.web.web-react.seed-2F6F5E",
+      "sessions": {
+        "component-choice": [
+          2,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          2,
+          3,
+          2
+        ],
+        "color-roles": [
+          2,
+          3,
+          2
+        ],
+        "shape-expressive": [
+          2,
+          2,
+          2
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          2,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 2,
+        "color-roles": 2,
+        "shape-expressive": 2,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r6-skill-r2",
+      "condition": "r6-skill",
+      "repeat": 2,
+      "cell": "expense-report.web.web-react.seed-2F6F5E",
+      "sessions": {
+        "component-choice": [
+          2,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          3,
+          3
+        ],
+        "color-roles": [
+          3,
+          3,
+          3
+        ],
+        "shape-expressive": [
+          2,
+          2,
+          2
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          2,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 2,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r6-skill-r3",
+      "condition": "r6-skill",
+      "repeat": 3,
+      "cell": "expense-report.web.web-react.seed-2F6F5E",
+      "sessions": {
+        "component-choice": [
+          2,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          2,
+          3,
+          2
+        ],
+        "color-roles": [
+          3,
+          2,
+          2
+        ],
+        "shape-expressive": [
+          2,
+          2,
+          2
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          2,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          2,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 2,
+        "color-roles": 2,
+        "shape-expressive": 2,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r6-skill-r1",
+      "condition": "r6-skill",
+      "repeat": 1,
+      "cell": "plant-shop.web.web-vue.classic",
+      "sessions": {
+        "component-choice": [
+          2,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          2,
+          2,
+          2
+        ],
+        "color-roles": [
+          3,
+          2,
+          2
+        ],
+        "shape-expressive": [
+          3,
+          3,
+          3
+        ],
+        "spacing-layout": [
+          3,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          2,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 2,
+        "color-roles": 2,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r6-skill-r2",
+      "condition": "r6-skill",
+      "repeat": 2,
+      "cell": "plant-shop.web.web-vue.classic",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          2
+        ],
+        "color-roles": [
+          2,
+          2,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          3,
+          3
+        ],
+        "spacing-layout": [
+          3,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          2,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 2,
+        "color-roles": 2,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r6-skill-r3",
+      "condition": "r6-skill",
+      "repeat": 3,
+      "cell": "plant-shop.web.web-vue.classic",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          3,
+          2
+        ],
+        "color-roles": [
+          2,
+          2,
+          2
+        ],
+        "shape-expressive": [
+          3,
+          3,
+          3
+        ],
+        "spacing-layout": [
+          3,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 3,
+        "color-roles": 2,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r6-skill-r1",
+      "condition": "r6-skill",
+      "repeat": 1,
+      "cell": "podcast-player.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          2,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          2,
+          2,
+          2
+        ],
+        "color-roles": [
+          3,
+          3,
+          3
+        ],
+        "shape-expressive": [
+          2,
+          3,
+          2
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          2,
+          3,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 2,
+        "color-roles": 3,
+        "shape-expressive": 2,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r6-skill-r2",
+      "condition": "r6-skill",
+      "repeat": 2,
+      "cell": "podcast-player.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          2,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          3
+        ],
+        "color-roles": [
+          3,
+          3,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          3,
+          3
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          2,
+          2,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r6-skill-r3",
+      "condition": "r6-skill",
+      "repeat": 3,
+      "cell": "podcast-player.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          2,
+          1,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          2
+        ],
+        "color-roles": [
+          3,
+          2,
+          3
+        ],
+        "shape-expressive": [
+          2,
+          3,
+          3
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 2,
+        "color-roles": 3,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-main-r1",
+      "condition": "r7-main",
+      "repeat": 1,
+      "cell": "clinic-schedule.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          3
+        ],
+        "hierarchy-typography": [
+          3,
+          3,
+          3
+        ],
+        "color-roles": [
+          3,
+          2,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          3,
+          3
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          3,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 3,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-main-r2",
+      "condition": "r7-main",
+      "repeat": 2,
+      "cell": "clinic-schedule.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          3
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          3
+        ],
+        "color-roles": [
+          3,
+          2,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          2,
+          3
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          2,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 3,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-main-r3",
+      "condition": "r7-main",
+      "repeat": 3,
+      "cell": "clinic-schedule.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          3
+        ],
+        "hierarchy-typography": [
+          3,
+          3,
+          2
+        ],
+        "color-roles": [
+          3,
+          2,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          2,
+          2
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          3,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 3,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 2,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-main-r1",
+      "condition": "r7-main",
+      "repeat": 1,
+      "cell": "expense-report.web.web-react.seed-2F6F5E",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          3,
+          2
+        ],
+        "color-roles": [
+          3,
+          3,
+          3
+        ],
+        "shape-expressive": [
+          2,
+          3,
+          2
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          2,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 2,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-main-r2",
+      "condition": "r7-main",
+      "repeat": 2,
+      "cell": "expense-report.web.web-react.seed-2F6F5E",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          3
+        ],
+        "color-roles": [
+          3,
+          3,
+          3
+        ],
+        "shape-expressive": [
+          2,
+          2,
+          2
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 2,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-main-r3",
+      "condition": "r7-main",
+      "repeat": 3,
+      "cell": "expense-report.web.web-react.seed-2F6F5E",
+      "sessions": {
+        "component-choice": [
+          2,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          3,
+          2
+        ],
+        "color-roles": [
+          3,
+          3,
+          3
+        ],
+        "shape-expressive": [
+          2,
+          2,
+          2
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          2,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 2,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-main-r1",
+      "condition": "r7-main",
+      "repeat": 1,
+      "cell": "plant-shop.web.web-vue.classic",
+      "sessions": {
+        "component-choice": [
+          2,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          2
+        ],
+        "color-roles": [
+          2,
+          2,
+          2
+        ],
+        "shape-expressive": [
+          3,
+          2,
+          3
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 2,
+        "color-roles": 2,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-main-r2",
+      "condition": "r7-main",
+      "repeat": 2,
+      "cell": "plant-shop.web.web-vue.classic",
+      "sessions": {
+        "component-choice": [
+          2,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          2
+        ],
+        "color-roles": [
+          2,
+          2,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          2,
+          3
+        ],
+        "spacing-layout": [
+          3,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 2,
+        "color-roles": 2,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-main-r3",
+      "condition": "r7-main",
+      "repeat": 3,
+      "cell": "plant-shop.web.web-vue.classic",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          2
+        ],
+        "color-roles": [
+          2,
+          2,
+          2
+        ],
+        "shape-expressive": [
+          3,
+          2,
+          3
+        ],
+        "spacing-layout": [
+          3,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          2,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 2,
+        "color-roles": 2,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-main-r1",
+      "condition": "r7-main",
+      "repeat": 1,
+      "cell": "podcast-player.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          2,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          3
+        ],
+        "color-roles": [
+          3,
+          3,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          3,
+          3
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          2,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-main-r2",
+      "condition": "r7-main",
+      "repeat": 2,
+      "cell": "podcast-player.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          2,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          3,
+          3
+        ],
+        "color-roles": [
+          3,
+          3,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          3,
+          3
+        ],
+        "spacing-layout": [
+          3,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-main-r3",
+      "condition": "r7-main",
+      "repeat": 3,
+      "cell": "podcast-player.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          2,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          2,
+          2,
+          2
+        ],
+        "color-roles": [
+          3,
+          3,
+          3
+        ],
+        "shape-expressive": [
+          2,
+          3,
+          2
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          3,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 2,
+        "color-roles": 3,
+        "shape-expressive": 2,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-states-r1",
+      "condition": "r7-states",
+      "repeat": 1,
+      "cell": "clinic-schedule.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          3
+        ],
+        "hierarchy-typography": [
+          3,
+          3,
+          3
+        ],
+        "color-roles": [
+          3,
+          2,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          3,
+          3
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          3,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 3,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-states-r2",
+      "condition": "r7-states",
+      "repeat": 2,
+      "cell": "clinic-schedule.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          3
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          3
+        ],
+        "color-roles": [
+          2,
+          2,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          2,
+          3
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          2,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 3,
+        "hierarchy-typography": 3,
+        "color-roles": 2,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-states-r3",
+      "condition": "r7-states",
+      "repeat": 3,
+      "cell": "clinic-schedule.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          3,
+          3,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          3,
+          3
+        ],
+        "color-roles": [
+          3,
+          3,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          3,
+          3
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          3,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 3,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-states-r1",
+      "condition": "r7-states",
+      "repeat": 1,
+      "cell": "expense-report.web.web-react.seed-2F6F5E",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          3,
+          3
+        ],
+        "color-roles": [
+          2,
+          3,
+          3
+        ],
+        "shape-expressive": [
+          2,
+          3,
+          2
+        ],
+        "spacing-layout": [
+          3,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          3,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          3,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 2,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-states-r2",
+      "condition": "r7-states",
+      "repeat": 2,
+      "cell": "expense-report.web.web-react.seed-2F6F5E",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          2
+        ],
+        "color-roles": [
+          3,
+          3,
+          3
+        ],
+        "shape-expressive": [
+          2,
+          2,
+          2
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          2,
+          2,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 2,
+        "color-roles": 3,
+        "shape-expressive": 2,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-states-r3",
+      "condition": "r7-states",
+      "repeat": 3,
+      "cell": "expense-report.web.web-react.seed-2F6F5E",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          3
+        ],
+        "hierarchy-typography": [
+          3,
+          3,
+          2
+        ],
+        "color-roles": [
+          3,
+          3,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          3,
+          2
+        ],
+        "spacing-layout": [
+          2,
+          3,
+          2
+        ],
+        "interaction-states": [
+          3,
+          3,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 3,
+        "hierarchy-typography": 3,
+        "color-roles": 3,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-states-r1",
+      "condition": "r7-states",
+      "repeat": 1,
+      "cell": "plant-shop.web.web-vue.classic",
+      "sessions": {
+        "component-choice": [
+          3,
+          3,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          2
+        ],
+        "color-roles": [
+          2,
+          2,
+          2
+        ],
+        "shape-expressive": [
+          3,
+          3,
+          3
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          2,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 3,
+        "hierarchy-typography": 2,
+        "color-roles": 2,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-states-r2",
+      "condition": "r7-states",
+      "repeat": 2,
+      "cell": "plant-shop.web.web-vue.classic",
+      "sessions": {
+        "component-choice": [
+          3,
+          3,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          3
+        ],
+        "color-roles": [
+          2,
+          2,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          2,
+          3
+        ],
+        "spacing-layout": [
+          3,
+          2,
+          3
+        ],
+        "interaction-states": [
+          3,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          3,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 3,
+        "hierarchy-typography": 3,
+        "color-roles": 2,
+        "shape-expressive": 3,
+        "spacing-layout": 3,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-states-r3",
+      "condition": "r7-states",
+      "repeat": 3,
+      "cell": "plant-shop.web.web-vue.classic",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          2
+        ],
+        "color-roles": [
+          2,
+          2,
+          2
+        ],
+        "shape-expressive": [
+          3,
+          2,
+          3
+        ],
+        "spacing-layout": [
+          3,
+          2,
+          2
+        ],
+        "interaction-states": [
+          2,
+          2,
+          2
+        ],
+        "dark-mode": [
+          3,
+          2,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 2,
+        "color-roles": 2,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 2,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-states-r1",
+      "condition": "r7-states",
+      "repeat": 1,
+      "cell": "podcast-player.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          3,
+          2,
+          2
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          2
+        ],
+        "color-roles": [
+          3,
+          2,
+          3
+        ],
+        "shape-expressive": [
+          3,
+          3,
+          3
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          3,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 2,
+        "hierarchy-typography": 2,
+        "color-roles": 3,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-states-r2",
+      "condition": "r7-states",
+      "repeat": 2,
+      "cell": "podcast-player.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          3,
+          3,
+          3
+        ],
+        "hierarchy-typography": [
+          3,
+          3,
+          2
+        ],
+        "color-roles": [
+          3,
+          2,
+          2
+        ],
+        "shape-expressive": [
+          3,
+          3,
+          3
+        ],
+        "spacing-layout": [
+          3,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          3,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 3,
+        "hierarchy-typography": 3,
+        "color-roles": 2,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    },
+    {
+      "runId": "r7-states-r3",
+      "condition": "r7-states",
+      "repeat": 3,
+      "cell": "podcast-player.web.web-empty.default",
+      "sessions": {
+        "component-choice": [
+          3,
+          3,
+          3
+        ],
+        "hierarchy-typography": [
+          3,
+          2,
+          2
+        ],
+        "color-roles": [
+          3,
+          3,
+          2
+        ],
+        "shape-expressive": [
+          3,
+          2,
+          3
+        ],
+        "spacing-layout": [
+          2,
+          2,
+          2
+        ],
+        "interaction-states": [
+          3,
+          3,
+          3
+        ],
+        "dark-mode": [
+          3,
+          3,
+          3
+        ],
+        "overall-polish": [
+          2,
+          2,
+          2
+        ]
+      },
+      "median": {
+        "component-choice": 3,
+        "hierarchy-typography": 2,
+        "color-roles": 3,
+        "shape-expressive": 3,
+        "spacing-layout": 2,
+        "interaction-states": 3,
+        "dark-mode": 3,
+        "overall-polish": 2
+      }
+    }
+  ]
+}
