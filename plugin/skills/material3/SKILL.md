@@ -105,13 +105,10 @@ judgment calls are not machine-checked).
   `ran: false` comes with `skippedReason` (no Playwright, browser or SDK): report it. Open every
   PNG yourself (overlaps and icons shown as words show only there), critique it against
   `CHECKLIST.md`, fix, then run `screenshot` and `verify` again. (F6, F8, F9, F10)
-- Web shots show the first screen only, as a person sees it without scrolling, with fixed bars
-  at their true place. Before you fix, list the five most visible defects and also check: every
-  state or part the request names exists; no value or label is truncated in a narrow column; at
-  1440 wide no pane is left mostly empty; at 412 wide nothing runs off the right edge and no
-  bottom bar hides content.
+- Web shots show the first screen; also check named states, truncated values, empty panes,
+  412 overflow (F9)
 - Plan check: pass `--states <file>`. Each `main` row must be visible in a main shot, each
-  `reached` row in its state's shot. Fix any row seen in none and render again. (F9)
+  `reached` row in its state's shot. Fix unseen rows; render again. (F9)
 
 ## 8. Report
 
@@ -124,8 +121,7 @@ judgment calls are not machine-checked).
   5. Checks that were skipped, each with its reason (for example "Flutter SDK not found:
      screenshots skipped").
   6. Requested items: the step 7 plan check, each row with its shot (main or state) and place.
-  7. Screenshot review: each problem found in the images (overlap, clipped text, covered
-     content, empty gutters, off-scheme colors, missing states) and its fix.
+  7. Screenshot review: each problem found in the images and its fix.
   8. Anything the user must run later (package install, `flutter create .`, an upgrade).
 
 ## When a tool is missing
