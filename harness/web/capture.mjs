@@ -208,7 +208,7 @@ async function captureAll({ origin, path, outDir }) {
           });
 
           const file = `${key}.png`;
-          await page.screenshot({ path: join(outDir, file), fullPage: true, animations: 'disabled', caret: 'hide' });
+          await page.screenshot({ path: join(outDir, file), fullPage: false, animations: 'disabled', caret: 'hide' });
           shots.push({ file, theme, viewport: vp.name });
 
           await page.addScriptTag({ content: axe.source });

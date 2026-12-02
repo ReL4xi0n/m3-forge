@@ -486,7 +486,7 @@ async function playwrightPage(browser, { width, height, theme }) {
       click: (x, y) => page.mouse.click(x, y),
       insertText: (text) => page.keyboard.insertText(text),
       press: (key) => page.keyboard.press(key),
-      screenshot: (path) => page.screenshot({ path, fullPage: true, animations: 'disabled', caret: 'hide' }),
+      screenshot: (path) => page.screenshot({ path, fullPage: false, animations: 'disabled', caret: 'hide' }),
       close: () => context.close(),
     };
   } catch (e) {
