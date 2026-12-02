@@ -165,7 +165,10 @@ mail" aria-label="Search mail">` and up to two trailing icon buttons. View:
 ## Date pickers
 
 No sheet [NOT FOUND] (web asset). Use a native `<input type="date">` inside an `m3-text-field`
-(typed entry always works and the browser supplies the calendar). For a modal picker, put it in an
+(typed entry always works and the browser supplies the calendar). The browser's own calendar glyph
+reads as an unstyled default next to M3 fields: hide it (`input::-webkit-calendar-picker-indicator
+{ display: none; }`) and add a trailing icon button with `calendar_today` and
+`aria-label="Choose date"` whose click calls `input.showPicker()`. For a modal picker, put it in an
 `m3-dialog`.
 
 ## Time pickers

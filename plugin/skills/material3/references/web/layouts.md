@@ -118,6 +118,19 @@ Rail from 840 wide, navigation bar below it, page title in the content.
 }
 ```
 
+Fixed and floating parts (the most common defects in judged web output):
+
+- Anything always present (mini-player, cart total, bulk-action bar) sits in the shell at every width,
+  directly above the navigation bar on compact and at the bottom of `.shell-main` from 840 wide. A
+  mini-player that shows only in one state, or only below 840, counts as missing.
+- A FAB or persistent bar never covers content: give `.pane` a bottom padding of its height plus
+  `--md-sys-space-200`, and lift the FAB above the navigation bar. Below 600 wide use the plain FAB
+  (icon only) instead of the extended FAB over a list.
+- Chip rows and toolbars on compact either wrap or scroll inside the content with the last item
+  fully visible; nothing ends cut at the viewport edge. A badge sits inside its icon's box.
+- From 840 wide no pane is mostly empty: a single item view takes the list-detail layout (the list,
+  queue or related items fill the other pane) or the content width shrinks to its column.
+
 ## Dashboard
 
 Shell, then a row of key numbers, then blocks in a grid that fills the pane.
